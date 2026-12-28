@@ -15,7 +15,7 @@ Close Claude before uninstalling or cleaning.
 
 Get the `.zip` for your system from [Releases](../../releases), unzip it in its own folder and open the program. There is nothing to install. It is not signed, so Windows may warn you the first time.
 
-## Build
+## Build from source (developers only)
 
 Needs [Rust](https://rustup.rs) and, to run, OpenGL.
 
