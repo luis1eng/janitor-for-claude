@@ -1,0 +1,230 @@
+Pembersihan
+Tidak ada yang ditemukan di sini.
+Apa yang disimpan dan di mana
+Segarkan
+Sedang bekerja di folder Claude…
+Tidak dapat membaca {}
+Copot
+Ini tampaknya miliknya:
+Berisi skill: {}
+Hanya entrinya di {}
+Kodenya juga menyebut jalur ini. Mungkin milik program lain, jadi aplikasi tidak menghapusnya:
+file
+dan {} lainnya
+Bawaan Claude. Sebaiknya jangan dihapus.
+Copot {}?
+Ini dihapus permanen, tanpa melalui Recycle Bin:
+Ini tampaknya miliknya, tetapi mungkin dari program lain. Centang yang juga ingin Anda hapus:
+Centang semua ({})
+Juga terpasang di: {}. Copot secara terpisah di sana.
+Ini berasal dari akun Claude Anda: jika tidak dihapus juga di sana, akan diunduh lagi.
+Setelah ini, aplikasi memandu Anda menyelesaikan langkah berikutnya.
+Claude sedang terbuka. Tutup untuk membersihkan atau mencopot, juga dari baki sistem.
+Batal
+Hapus permanen
+{} telah dicopot. Sudah diperiksa di disk: folder dan catatannya sudah tidak ada.
+Ini masih ada dengan namanya, atau menyebutnya:
+Tidak ada yang diubah.
+Tidak dapat diselesaikan. Tutup Claude dan coba lagi.
+Tugas berhenti tiba-tiba. Segarkan untuk melihat keadaan saat ini.
+Jendela tidak dapat dibuka. Aplikasi memerlukan OpenGL 2.0 atau lebih baru; memperbarui driver grafis biasanya mengatasinya.
+Ini dihapus dari PC:
+Simpan cadangan dulu, agar bisa dipulihkan
+Tanpa cadangan, ini tidak dapat dipulihkan.
+Hapus
+Nonaktifkan
+Aktifkan
+Kelola di web
+{} nonaktif. Mulai ulang Claude untuk menerapkannya.
+{} aktif. Mulai ulang Claude untuk menerapkannya.
+Tampilkan hanya yang ganda ({})
+Ganda, dengan isi yang sama, di: {}
+Ganda, dengan isi berbeda, di: {}
+Salah satu skill-nya juga terpasang terpisah: {}
+Juga termasuk dalam plugin {}
+Tinjauan keamanan: tidak ada yang menonjol
+Tinjauan keamanan: {} hal yang perlu diketahui
+File yang tidak ditinjau, terlalu besar atau dari pustaka lain: {}
+Ini panduan berdasarkan kata-kata dalam kode, bukan antivirus. Banyak plugin bagus melakukan hal-hal ini.
+Menjalankan program
+Berjalan sendiri saat ada peristiwa Claude (hook)
+Terhubung ke internet
+Menyebut folder pribadi atau file berisi kunci
+Menyebut cara melewati permintaan izin Claude
+Berisi program terkompilasi, yang tidak dapat ditinjau
+Konektor
+Konektor
+Kemungkinan besar tidak akan berfungsi.
+Ada di jaringan: aplikasi tidak memeriksanya.
+Tidak ada masalah. Aplikasi tidak menjalankannya untuk memeriksa.
+Programnya tidak ditemukan di PC ini.
+Salah satu filenya tidak ditemukan.
+Folder proyeknya tidak ditemukan.
+Tidak memiliki program maupun alamat.
+Dihapus
+Sisa
+Nama plugin atau skill
+Cari sisa
+Pilih .zip-nya…
+Dengan .zip yang dipakai saat memasang, lebih banyak yang ditemukan: aplikasi membaca di kodenya folder mana yang dipakai. Anda juga bisa melepasnya di sini.
+Sebuah file Claude tidak dapat dibaca, jadi aplikasi tidak tahu apa yang telah dihapus. Lihat pemberitahuan di atas.
+Belum ada apa-apa. Aplikasi mengingat apa yang terpasang, jadi akan muncul di sini meskipun Anda menghapusnya dari Claude.
+Hapus dari daftar
+Tidak ada sisa di tempat yang diketahui aplikasi.
+Kemungkinan sisa: {}
+Tinjau dan hapus
+{} menyebut namanya. Aplikasi tidak mengubahnya.
+Pencarian dilakukan berdasarkan nama di folder Claude, di folder tersembunyi pengguna Anda, di .config dan AppData (Linux: .local/share), serta di jalur yang disebut kodenya, jika aplikasi pernah melihatnya. Data yang disimpan dengan nama lain yang tidak ditulis jelas di kodenya tidak dapat ditemukan.
+Hapus sisa dari {}?
+Sisa {} yang Anda pilih telah dihapus.
+{} masih terpasang. Copot dari tabnya: sisanya juga akan dicari.
+{} tidak muncul kembali setelah Claude dibuka.
+Tidak muncul kembali setelah Claude dibuka.
+Muncul kembali, jadi masih ada di akun Anda. Lokasinya: {}
+Tutup Claude, hapus di situs web, muat ulang halaman untuk memastikan tetap terhapus, lalu copot lagi di sini.
+Buka halaman untuk menghapusnya dari akun
+Jika di situs web sudah terhapus, server Claude yang mengirimkannya lagi: aplikasi ini tidak dapat mencegahnya.
+Sudah dicopot dari PC ini.
+Dengan Claude tertutup, hapus dari akun Anda dan muat ulang halaman untuk memastikan tetap terhapus.
+Claude terbuka. Sejauh ini belum muncul kembali: {} mnt. Biarkan keduanya terbuka sampai {total}.
+Tutup Claude sepenuhnya, juga dari baki sistem, lalu buka lagi. Aplikasi akan memeriksa apakah muncul kembali.
+Buka Claude dan biarkan aplikasi ini terbuka. Aplikasi akan memeriksa apakah muncul kembali.
+file terlalu besar
+tidak ada plugin atau skill di dalamnya
+Cadangan
+Aplikasi menyimpan di sini salinan dari yang Anda copot: {}
+Belum ada cadangan.
+Cadangan mungkin berisi kata sandi atau kunci yang disimpan plugin. Hapus yang tidak Anda perlukan.
+Hapus
+Pulihkan
+Pulihkan {}?
+Ini dibuat atau mendapatkan kembali entrinya. Yang sudah ada tidak ditimpa:
+Hapus cadangan {}?
+Anda tidak akan bisa memulihkannya.
+{} telah dipulihkan. Mulai ulang Claude untuk melihatnya.
+Cadangan {} telah dihapus.
+{} mnt lalu
+{} jam lalu
+{} hari lalu
+jalur berisi karakter yang tidak valid
+cadangan tidak valid
+sudah ada
+file sekarang memiliki format lain
+Ringkasan
+total
+Tinjau dan bersihkan
+Claude memakai {} di PC ini
+Plugin dan skill
+Yang dapat dihapus Pembersihan
+Percakapan dan proyek
+File Claude lainnya
+Tidak ada yang perlu dibersihkan.
+Bersihkan ({})
+Login, pengaturan, proyek, dan percakapan Anda tidak pernah disentuh.
+Disarankan
+Opsional: periksa sebelum mencentang
+Kosongkan {}?
+{} telah dikosongkan.
+Ini tidak dapat dihapus. Tutup Claude dan coba lagi:
+Claude sedang terbuka. Tutup dan coba lagi.
+Cache aplikasi
+Claude akan membuatnya lagi. Pembukaan berikutnya mungkin lebih lambat.
+Log dan file sementara
+Catatan teknis dan laporan kerusakan. Claude tidak memerlukannya.
+Versi lama plugin
+Claude sudah menggantinya dengan versi yang lebih baru.
+Sisa plugin yang dicopot
+File, data tersimpan, dan tempat sampah milik Claude. Anda tidak akan bisa memulihkannya.
+File kerja dari sesi sebelumnya
+Folder kerja Claude. Mungkin berisi draf yang tidak Anda simpan di tempat lain.
+Unduhan besar
+Claude mengunduhnya lagi saat diperlukan, dan ukurannya bisa beberapa GB. Ada laporan tentang file di dalam mesin virtual Cowork yang hilang saat dipasang ulang.
+Cache
+Log
+Laporan kerusakan
+Mesin virtual Cowork
+Salinan Claude Code di dalam aplikasi
+File sementara
+File kerja
+Tempat sampah Claude
+Versi lama
+Ekstensi
+Claude Code, dari akun Anda
+Claude desktop
+Claude desktop, dari akun Anda
+Proyek
+File terpasang
+Catatan akun
+Data tersimpan
+Pengaturan tersimpan
+Nama sama
+Dipakai oleh kodenya
+Folder asli dari tautan
+folder pengguna tidak ditemukan
+pengenal plugin tidak valid
+jalur keluar dari folder yang seharusnya
+mungkin sedang dipakai lagi
+sudah terpasang lagi
+masih ada di disk
+entrinya masih ada
+Plugin
+Plugin
+Skill
+Skill
+Bahasa sistem
+Pemberitahuan keamanan
+Jika proyek, plugin, atau skill dari orang lain berisi tautan ke komputer lain, aplikasi ini mungkin mengikutinya saat dibuka atau disegarkan. Windows kemudian dapat mengirim ke komputer itu data yang membantu menebak kata sandi Anda. Simpan hanya yang Anda percayai.
+Claude sedang terbuka
+Claude tertutup
+Bisa dibersihkan
+Perlu ditinjau
+Berulang
+Hasil
+Pengaturan
+Bahasa
+Dibuat oleh {}
+Tidak resmi: tidak dibuat atau didukung oleh Anthropic.
+Cari plugin, skill, dan konektor
+Tidak ada yang ditemukan dengan nama itu.
+Tutup
+Semuanya sudah diperbarui.
+Pilih beberapa
+Dipilih: {}
+Copot {} sekaligus?
+Dicopot: {}.
+Tidak ada yang dicopot.
+{} tidak dapat dicopot.
+Simpan cadangan masing-masing terlebih dahulu
+Ini bawaan Claude dan tidak disarankan untuk dihapus: {}
+Ini berasal dari akun Claude Anda dan akan diunduh lagi kecuali dihapus juga di sana: {}
+Marketplace
+Salinannya di PC ini
+tidak dipakai plugin apa pun
+dipakai oleh {}
+Hapus {}?
+Hapus marketplace {}?
+Tidak ada plugin terpasang yang memakainya. Ini dihapus dari PC:
+Tidak ada cadangan. Untuk mengembalikannya, tambahkan lagi di Claude: {}
+Ini yang resmi: Claude mungkin menambahkannya lagi sendiri.
+Claude mungkin menambahkannya lagi karena proyek ini memintanya: {}
+Marketplace {} telah dihapus.
+Tidak ada lagi plugin yang memakai marketplace ini: {}. Anda dapat menghapusnya di Plugin.
+Marketplace plugin ini, {}, sudah tidak ada di Claude. Jika plugin tidak dimuat atau diperbarui, tambahkan lagi di sana.
+Cadangan lama
+Hapus yang lama ({})
+Berumur lebih dari 3 bulan. Memakan {} dan mungkin berisi kunci.
+Hapus {} cadangan lama?
+Anda tidak akan bisa memulihkan:
+Cadangan lama dihapus. {} dibebaskan.
+Mencopot {}…
+Mencopot {} sekaligus…
+Menghapus {}…
+Membersihkan…
+Memulihkan {}…
+Menghapus cadangan…
+Menghapus cadangan lama…
+Menghapus sisa…
+Mencari sisa {}…
+Membaca .zip…
+Dialog berkas tidak ditemukan. Pasang zenity, atau jatuhkan .zip ke jendela ini.
+Pencarian {} selesai.

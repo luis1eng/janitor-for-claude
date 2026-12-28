@@ -1,0 +1,230 @@
+Nettoyage
+Rien trouvé ici.
+Ce qu'il enregistre et où
+Actualiser
+Travail en cours dans les dossiers de Claude…
+Impossible de lire {}
+Désinstaller
+Ces éléments semblent lui appartenir :
+Contient les skills : {}
+Uniquement son entrée dans {}
+Son code mentionne aussi ces chemins. Ils peuvent appartenir à d'autres programmes, l'application ne les supprime donc pas :
+fichiers
+et {} de plus
+Fourni avec Claude. Il est déconseillé de le supprimer.
+Désinstaller {} ?
+Suppression définitive, sans passer par la Corbeille :
+Ces éléments semblent lui appartenir, mais peuvent venir d'un autre programme. Cochez ceux que vous voulez aussi supprimer :
+Tout cocher ({})
+Également installé dans : {}. Désinstallez-le là-bas séparément.
+Il vient de votre compte Claude : si vous ne l'y supprimez pas aussi, il sera de nouveau téléchargé.
+Ensuite, l'application vous guide pour les étapes restantes.
+Claude est ouvert. Fermez-le pour nettoyer ou désinstaller, y compris dans la zone de notification.
+Annuler
+Supprimer définitivement
+{} a été désinstallé. Vérifié sur le disque : ses dossiers et ses enregistrements ont disparu.
+Ces éléments existent encore à son nom ou le mentionnent :
+Rien n'a été modifié.
+L'opération n'a pas pu être terminée. Fermez Claude et réessayez.
+La tâche s'est arrêtée de façon inattendue. Actualisez pour voir l'état actuel.
+La fenêtre n'a pas pu s'ouvrir. L'application nécessite OpenGL 2.0 ou une version ultérieure ; mettre à jour le pilote graphique suffit généralement.
+Ceci sera supprimé du PC :
+Enregistrer d'abord une sauvegarde, pour pouvoir le restaurer
+Sans sauvegarde, la récupération est impossible.
+Retirer
+Désactiver
+Activer
+Gérer sur le web
+{} est désactivé. Redémarrez Claude pour l'appliquer.
+{} est activé. Redémarrez Claude pour l'appliquer.
+Afficher uniquement les doublons ({})
+En double, avec le même contenu, dans : {}
+En double, avec un contenu différent, dans : {}
+L'un de ses skills est aussi installé séparément : {}
+Également inclus dans le plugin {}
+Examen de sécurité : rien à signaler
+Examen de sécurité : points à connaître : {}
+Fichiers non examinés, trop volumineux ou issus d'autres bibliothèques : {}
+C'est une indication basée sur les mots du code, pas un antivirus. Beaucoup de bons plugins font ces choses.
+Exécute des programmes
+Se lance seul lors d'événements de Claude (hooks)
+Se connecte à Internet
+Mentionne des dossiers personnels ou des fichiers contenant des clés
+Mentionne le contournement des demandes d'autorisation de Claude
+Contient des programmes compilés, impossibles à examiner
+Connecteur
+Connecteurs
+Il ne fonctionnera probablement pas.
+Il est sur le réseau : l'application ne le vérifie pas.
+Aucun problème trouvé. L'application ne le lance pas pour le vérifier.
+Son programme est introuvable sur ce PC.
+L'un de ses fichiers est introuvable.
+Le dossier de son projet est introuvable.
+Il n'a ni programme ni adresse.
+Supprimés
+Restes
+Nom du plugin ou du skill
+Chercher les restes
+Choisir son .zip…
+Avec le .zip qui a servi à l'installer, on en trouve davantage : l'application lit dans son code les dossiers qu'il utilise. Vous pouvez aussi le déposer ici.
+Un fichier de Claude n'a pas pu être lu, l'application ne peut donc pas savoir ce qui a été supprimé. Voir l'avis ci-dessus.
+Rien pour l'instant. L'application se souvient de ce qu'elle voit installé : il apparaîtra donc ici même si vous le supprimez depuis Claude.
+Retirer de la liste
+Aucun reste aux emplacements que l'application connaît.
+Restes possibles : {}
+Vérifier et supprimer
+{} mentionne son nom. L'application ne le modifie pas.
+La recherche s'est faite par nom dans les dossiers de Claude, dans les dossiers cachés de votre utilisateur, dans .config et AppData (Linux: .local/share), et dans les chemins cités par son code, si l'application l'a déjà vu. Les données enregistrées sous un autre nom que son code n'écrit pas en toutes lettres sont introuvables.
+Supprimer ce qui reste de {} ?
+Les restes de {} que vous avez choisis ont été supprimés.
+{} est installé. Désinstallez-le depuis son onglet : ses restes seront aussi recherchés.
+{} n'est pas revenu après l'ouverture de Claude.
+Il n'est pas revenu après l'ouverture de Claude.
+Il est revenu, il est donc toujours dans votre compte. Il se trouve dans : {}
+Fermez Claude, supprimez-le sur le site, rechargez la page pour vérifier qu'il reste supprimé, puis désinstallez-le de nouveau ici.
+Ouvrir la page pour le supprimer du compte
+Si le site l'affiche déjà comme supprimé, ce sont les serveurs de Claude qui le renvoient : cette application ne peut pas l'empêcher.
+Désinstallé de ce PC.
+Claude étant fermé, supprimez-le de votre compte et rechargez la page pour vérifier qu'il reste supprimé.
+Claude est ouvert. Il n'est pas revenu pour l'instant : {} min. Laissez les deux ouverts jusqu'à {total}.
+Fermez complètement Claude, y compris dans la zone de notification, puis rouvrez-le. L'application vérifiera s'il revient.
+Ouvrez Claude et laissez cette application ouverte. Elle vérifiera s'il revient.
+le fichier est trop volumineux
+il ne contient ni plugin ni skill
+Sauvegardes
+L'application enregistre ici une copie de ce que vous désinstallez : {}
+Il n'y a pas encore de sauvegarde.
+Une sauvegarde peut contenir des mots de passe ou des clés enregistrés par le plugin. Supprimez celles dont vous n'avez pas besoin.
+Supprimer
+Restaurer
+Restaurer {} ?
+Ceci est créé ou retrouve son entrée. Rien de ce qui existe déjà n'est écrasé :
+Supprimer la sauvegarde de {} ?
+Vous ne pourrez plus la restaurer.
+{} a été restauré. Redémarrez Claude pour le voir.
+La sauvegarde de {} a été supprimée.
+il y a {} min
+il y a {} h
+il y a {} jours
+le chemin contient des caractères non valides
+la sauvegarde n'est pas valide
+il existe déjà
+le fichier a maintenant un autre format
+Résumé
+au total
+Vérifier et nettoyer
+Claude utilise {} sur ce PC
+Plugins et skills
+Ce que le nettoyage peut supprimer
+Conversations et projets
+Autres fichiers de Claude
+Il n'y a rien à nettoyer.
+Nettoyer ({})
+Votre connexion, vos réglages, vos projets et vos conversations ne sont jamais touchés.
+Recommandé
+Facultatif : vérifiez avant de cocher
+Libérer {} ?
+{} libérés.
+Ceci n'a pas pu être supprimé. Fermez Claude et réessayez :
+Claude est ouvert. Fermez-le et réessayez.
+Cache de l'application
+Claude le recrée. Le prochain démarrage peut être plus lent.
+Journaux et fichiers temporaires
+Données techniques et rapports de plantage. Claude n'en a pas besoin.
+Anciennes versions de plugins
+Claude les a déjà remplacées par une version plus récente.
+Restes de plugins désinstallés
+Fichiers, données enregistrées et corbeille propre à Claude. Vous ne pourrez pas les récupérer.
+Fichiers de travail des sessions précédentes
+Le dossier de travail de Claude. Il peut contenir des brouillons que vous n'avez pas enregistrés ailleurs.
+Téléchargements volumineux
+Claude les télécharge de nouveau quand il en a besoin, et ils peuvent occuper plusieurs Go. Un utilisateur a signalé la perte de fichiers conservés dans la machine virtuelle de Cowork lors de sa réinstallation.
+Cache
+Journaux
+Rapports de plantage
+Machine virtuelle de Cowork
+Copie de Claude Code dans l'application
+Fichiers temporaires
+Fichiers de travail
+Corbeille de Claude
+Ancienne version
+Extension
+Claude Code, depuis votre compte
+Claude pour ordinateur
+Claude pour ordinateur, depuis votre compte
+Projet
+Fichiers installés
+Fiche du compte
+Données enregistrées
+Réglages enregistrés
+Même nom
+Son code l'utilise
+Dossier d'origine du lien
+dossier utilisateur introuvable
+identifiant de plugin non valide
+le chemin sort du dossier attendu
+il est peut-être de nouveau utilisé
+il est de nouveau installé
+toujours sur le disque
+l'entrée est toujours là
+Plugin
+Plugins
+Skill
+Skills
+Langue du système
+Avis de sécurité
+Si un projet, un plugin ou un skill d'une autre personne contient un lien vers un autre ordinateur, cette application peut le suivre à l'ouverture ou lors d'une actualisation. Windows pourrait alors envoyer à cet ordinateur des données qui aident à deviner votre mot de passe. Ne gardez que ceux en qui vous avez confiance.
+Claude est ouvert
+Claude est fermé
+Peut être nettoyé
+À vérifier
+En double
+Résultats
+Paramètres
+Langue
+Créé par {}
+Non officiel : ni créé ni approuvé par Anthropic.
+Rechercher des plugins, skills et connecteurs
+Rien trouvé avec ce nom.
+Fermer
+Tout est à jour.
+En sélectionner plusieurs
+Sélectionnés : {}
+Désinstaller {} éléments à la fois ?
+Désinstallés : {}.
+Rien n'a été désinstallé.
+{} n'a pas pu être désinstallé.
+Enregistrer d'abord une sauvegarde de chacun
+Fournis avec Claude, il est déconseillé de les supprimer : {}
+Ils viennent de votre compte Claude et seront téléchargés à nouveau si vous ne les y retirez pas aussi : {}
+Marketplaces
+Sa copie sur ce PC
+aucun plugin ne l'utilise
+utilisé par {}
+Retirer {} ?
+Retirer le marketplace {} ?
+Aucun plugin installé ne l'utilise. Ceci est supprimé du PC :
+Aucune sauvegarde n'est faite. Pour le récupérer, ajoutez-le à nouveau dans Claude : {}
+C'est l'officiel : Claude peut l'ajouter à nouveau de lui-même.
+Claude peut l'ajouter à nouveau, car ce projet le demande : {}
+Le marketplace {} a été retiré.
+Plus aucun plugin n'utilise ce marketplace : {}. Vous pouvez le retirer dans Plugins.
+Le marketplace de ce plugin, {}, n'est plus dans Claude. Si le plugin ne se charge pas ou ne se met pas à jour, ajoutez-le à nouveau.
+Anciennes sauvegardes
+Supprimer les anciennes ({})
+Elles ont plus de 3 mois. Elles occupent {} et peuvent contenir des clés.
+Supprimer les anciennes sauvegardes ({}) ?
+Vous ne pourrez plus restaurer :
+Anciennes sauvegardes supprimées. {} libérés.
+Désinstallation de {}…
+Désinstallation de {} éléments…
+Retrait de {}…
+Nettoyage…
+Restauration de {}…
+Suppression de la sauvegarde…
+Suppression des anciennes sauvegardes…
+Suppression des restes…
+Recherche des restes de {}…
+Lecture du .zip…
+Aucun sélecteur de fichiers trouvé. Installez zenity ou déposez le .zip sur cette fenêtre.
+Recherche de {} terminée.

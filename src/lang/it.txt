@@ -1,0 +1,230 @@
+Pulizia
+Qui non è stato trovato nulla.
+Cosa salva e dove
+Aggiorna
+Operazioni in corso nelle cartelle di Claude…
+Impossibile leggere {}
+Disinstalla
+Sembrano appartenergli:
+Include le skill: {}
+Solo la sua voce in {}
+Il suo codice nomina anche questi percorsi. Possono appartenere ad altri programmi, quindi l'app non li elimina:
+file
+e altri {}
+Fornito con Claude. Si consiglia di non eliminarlo.
+Disinstallare {}?
+Verrà eliminato definitivamente, senza passare dal Cestino:
+Sembrano appartenergli, ma possono essere di un altro programma. Seleziona quelli che vuoi eliminare:
+Seleziona tutti ({})
+Installato anche in: {}. Disinstallalo lì separatamente.
+Proviene dal tuo account Claude: se non lo rimuovi anche lì, verrà scaricato di nuovo.
+Dopo, l'app ti guida nei passaggi restanti.
+Claude è aperto. Chiudilo per pulire o disinstallare, anche dall'area di notifica.
+Annulla
+Elimina definitivamente
+{} è stato disinstallato. Verificato sul disco: le sue cartelle e registrazioni non ci sono più.
+Esistono ancora con il suo nome, o lo menzionano:
+Non è stato modificato nulla.
+Impossibile completare l'operazione. Chiudi Claude e riprova.
+L'attività si è interrotta in modo imprevisto. Aggiorna per vedere lo stato attuale.
+Impossibile aprire la finestra. L'app richiede OpenGL 2.0 o successivo; di solito basta aggiornare il driver grafico.
+Questo verrà eliminato dal PC:
+Salva prima un backup, per poterlo ripristinare
+Senza backup non sarà possibile recuperarlo.
+Rimuovi
+Disattiva
+Attiva
+Gestisci sul web
+{} è disattivato. Riavvia Claude per applicare la modifica.
+{} è attivato. Riavvia Claude per applicare la modifica.
+Mostra solo i duplicati ({})
+Duplicato, con lo stesso contenuto, in: {}
+Duplicato, con un contenuto diverso, in: {}
+Una delle sue skill è installata anche separatamente: {}
+Incluso anche nel plugin {}
+Controllo di sicurezza: nulla da segnalare
+Controllo di sicurezza: aspetti da conoscere: {}
+File non controllati, troppo grandi o di altre librerie: {}
+È un'indicazione basata sulle parole del codice, non un antivirus. Molti buoni plugin fanno queste cose.
+Esegue programmi
+Si avvia da solo in risposta a eventi di Claude (hook)
+Si connette a Internet
+Menziona cartelle personali o file con chiavi
+Menziona come saltare le richieste di autorizzazione di Claude
+Include programmi compilati, che non si possono controllare
+Connettore
+Connettori
+Probabilmente non funzionerà.
+È in rete: l'app non lo controlla.
+Nessun problema trovato. L'app non lo avvia per controllarlo.
+Il suo programma non è stato trovato su questo PC.
+Uno dei suoi file non è stato trovato.
+La cartella del suo progetto non è stata trovata.
+Non ha né un programma né un indirizzo.
+Rimossi
+Residui
+Nome del plugin o della skill
+Cerca residui
+Scegli il suo .zip…
+Con il .zip da cui l'hai installato si trova di più: l'app legge nel codice quali cartelle usa. Puoi anche trascinarlo qui.
+Impossibile leggere un file di Claude, quindi l'app non può sapere cosa è stato rimosso. Vedi l'avviso sopra.
+Ancora nulla. L'app ricorda ciò che vede installato, quindi apparirà qui anche se lo rimuovi da Claude.
+Rimuovi dall'elenco
+Nessun residuo nei posti che l'app conosce.
+Possibili residui: {}
+Controlla ed elimina
+{} menziona il suo nome. L'app non lo modifica.
+La ricerca è stata fatta per nome nelle cartelle di Claude, nelle cartelle nascoste del tuo utente, in .config e in AppData (Linux: .local/share), e nei percorsi nominati dal codice, se l'app l'ha visto. I dati salvati con un altro nome che il codice non scrive per esteso non si possono trovare.
+Eliminare ciò che resta di {}?
+I residui di {} che hai scelto sono stati eliminati.
+{} è installato. Disinstallalo dalla sua scheda: così si cercano anche i residui.
+{} non è tornato dopo l'apertura di Claude.
+Non è tornato dopo l'apertura di Claude.
+È tornato, quindi è ancora nel tuo account. Si trova in: {}
+Chiudi Claude, rimuovilo dal sito, ricarica la pagina per verificare che resti rimosso e disinstallalo di nuovo qui.
+Apri la pagina per rimuoverlo dall'account
+Se il sito lo mostra già come rimosso, sono i server di Claude a inviarlo di nuovo: questa app non può impedirlo.
+Disinstallato da questo PC.
+Con Claude chiuso, rimuovilo dal tuo account e ricarica la pagina per verificare che resti rimosso.
+Claude è aperto. Finora non è tornato: {} min. Tieni aperti entrambi fino a {total}.
+Chiudi completamente Claude, anche dall'area di notifica, e riaprilo. L'app controllerà se ritorna.
+Apri Claude e lascia aperta questa app. Controllerà se ritorna.
+il file è troppo grande
+non contiene plugin né skill
+Backup
+L'app salva qui una copia di ciò che disinstalli: {}
+Non ci sono ancora backup.
+Un backup può contenere password o chiavi salvate dal plugin. Elimina quelli che non ti servono.
+Elimina
+Ripristina
+Ripristinare {}?
+Questo viene creato o recupera la sua voce. Nulla di ciò che esiste già viene sovrascritto:
+Eliminare il backup di {}?
+Non potrai più ripristinarlo.
+{} è stato ripristinato. Riavvia Claude per vederlo.
+Il backup di {} è stato eliminato.
+{} min fa
+{} h fa
+{} giorni fa
+il percorso contiene caratteri non validi
+il backup non è valido
+esiste già
+il file ora ha un altro formato
+Riepilogo
+in totale
+Controlla e pulisci
+Claude occupa {} su questo PC
+Plugin e skill
+Cosa può eliminare la pulizia
+Conversazioni e progetti
+Altri file di Claude
+Non c'è nulla da pulire.
+Pulisci ({})
+Accesso, impostazioni, progetti e conversazioni non vengono mai toccati.
+Consigliato
+Facoltativo: controlla prima di selezionare
+Liberare {}?
+Liberati {}.
+Impossibile eliminare questi elementi. Chiudi Claude e riprova:
+Claude è aperto. Chiudilo e riprova.
+Cache dell'app
+Claude la ricrea. Il prossimo avvio può essere più lento.
+Log e file temporanei
+Registrazioni tecniche e rapporti sugli arresti anomali. Claude non ne ha bisogno.
+Vecchie versioni dei plugin
+Claude le ha già sostituite con una versione più recente.
+Residui di plugin disinstallati
+File, dati salvati e il cestino proprio di Claude. Non potrai recuperarli.
+File di lavoro di sessioni passate
+La cartella di lavoro di Claude. Può contenere bozze che non hai salvato altrove.
+Download di grandi dimensioni
+Claude li scarica di nuovo quando gli servono e possono occupare diversi GB. Esiste una segnalazione di file conservati nella macchina virtuale di Cowork andati persi quando è stata reinstallata.
+Cache
+Log
+Rapporti sugli arresti anomali
+Macchina virtuale di Cowork
+Copia di Claude Code dentro l'app
+File temporanei
+File di lavoro
+Cestino di Claude
+Vecchia versione
+Estensione
+Claude Code, dal tuo account
+Claude per desktop
+Claude per desktop, dal tuo account
+Progetto
+File installati
+Scheda dell'account
+Dati salvati
+Impostazioni salvate
+Stesso nome
+Il suo codice la usa
+Cartella originale del collegamento
+cartella utente non trovata
+identificatore del plugin non valido
+il percorso esce dalla cartella prevista
+potrebbe essere di nuovo in uso
+è di nuovo installato
+ancora sul disco
+la voce è ancora presente
+Plugin
+Plugin
+Skill
+Skill
+Lingua del sistema
+Avviso di sicurezza
+Se un progetto, un plugin o una skill di un'altra persona contiene un collegamento a un altro computer, questa app potrebbe seguirlo all'apertura o durante l'aggiornamento. Windows potrebbe allora inviare a quel computer dati che aiutano a indovinare la tua password. Conserva solo quelli di cui ti fidi.
+Claude è aperto
+Claude è chiuso
+Si può pulire
+Da controllare
+Ripetuta
+Risultati
+Impostazioni
+Lingua
+Creato da {}
+Non ufficiale: non creata né approvata da Anthropic.
+Cerca plugin, skill e connettori
+Nessun risultato con questo nome.
+Chiudi
+Tutto aggiornato.
+Seleziona più elementi
+Selezionati: {}
+Disinstallare {} elementi insieme?
+Disinstallati: {}.
+Non è stato disinstallato nulla.
+Impossibile disinstallare {}.
+Salva prima un backup di ciascuno
+Sono incluse in Claude ed è sconsigliato eliminarle: {}
+Provengono dal tuo account Claude e verranno scaricati di nuovo se non li rimuovi anche lì: {}
+Marketplace
+La sua copia su questo PC
+nessun plugin lo usa
+usato da {}
+Rimuovere {}?
+Rimuovere il marketplace {}?
+Nessun plugin installato lo usa. Questo viene eliminato dal PC:
+Non viene salvato un backup. Per riaverlo, aggiungilo di nuovo in Claude: {}
+È quello ufficiale: Claude potrebbe aggiungerlo di nuovo da solo.
+Claude potrebbe aggiungerlo di nuovo, perché questo progetto lo richiede: {}
+Il marketplace {} è stato rimosso.
+Nessun plugin usa più questo marketplace: {}. Puoi rimuoverlo in Plugin.
+Il marketplace di questo plugin, {}, non è più in Claude. Se il plugin non si carica o non si aggiorna, aggiungilo di nuovo lì.
+Backup vecchi
+Elimina quelli vecchi ({})
+Hanno più di 3 mesi. Occupano {} e possono contenere chiavi.
+Eliminare i backup vecchi ({})?
+Non potrai ripristinare:
+Backup vecchi eliminati. Liberati {}.
+Disinstallazione di {}…
+Disinstallazione di {} elementi…
+Rimozione di {}…
+Pulizia in corso…
+Ripristino di {}…
+Eliminazione del backup…
+Eliminazione dei backup vecchi…
+Eliminazione dei residui…
+Ricerca dei residui di {}…
+Lettura del file .zip…
+Nessuna finestra di selezione file trovata. Installa zenity o trascina il file .zip in questa finestra.
+Ricerca di {} completata.

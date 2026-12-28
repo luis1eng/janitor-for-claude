@@ -1,0 +1,230 @@
+Cleanup
+Nothing found here.
+What it stores and where
+Refresh
+Working in the Claude folders…
+Could not read {}
+Uninstall
+These look like they belong to it:
+Includes the skills: {}
+Only its entry in {}
+Its code also names these paths. They may belong to other programs, so the app does not delete them:
+files
+and {} more
+Ships with Claude. Deleting it is not recommended.
+Uninstall {}?
+This is deleted permanently, without going to the Recycle Bin:
+These look like they belong to it, but may be from another program. Tick the ones you also want to delete:
+Tick all ({})
+Also installed in: {}. Uninstall it there separately.
+It comes from your Claude account: unless you remove it there too, it will be downloaded again.
+After this, the app guides you through the remaining steps.
+Claude is open. Close it to clean or uninstall, from the system tray too.
+Cancel
+Delete permanently
+{} was uninstalled. Checked on disk: its folders and records are gone.
+These still exist with its name, or mention it:
+Nothing was changed.
+It could not be finished. Close Claude and try again.
+The task stopped unexpectedly. Refresh to see the current state.
+The window could not be opened. The app needs OpenGL 2.0 or later; updating the graphics driver usually fixes it.
+This is deleted from the PC:
+Save a backup first, to be able to restore it
+Without a backup it cannot be recovered.
+Remove
+Turn off
+Turn on
+Manage on the web
+{} is off. Restart Claude to apply it.
+{} is on. Restart Claude to apply it.
+Show only the repeated ones ({})
+Repeated, with the same content, in: {}
+Repeated, with other content, in: {}
+One of its skills is also installed separately: {}
+Also included in the plugin {}
+Security review: nothing stands out
+Security review: {} things to know
+Files not reviewed, too large or from other libraries: {}
+It is a guide based on the words in the code, not an antivirus. Many good plugins do these things.
+Runs programs
+Starts by itself on Claude events (hooks)
+Connects to the internet
+Mentions personal folders or files with keys
+Mentions skipping Claude's permission prompts
+Includes compiled programs, which cannot be reviewed
+Connector
+Connectors
+It will probably not work.
+It is on the network: the app does not check it.
+No problems found. The app does not start it to check it.
+Its program was not found on this PC.
+One of its files was not found.
+Its project folder was not found.
+It has neither a program nor an address.
+Removed
+Leftovers
+Name of the plugin or skill
+Look for leftovers
+Choose its .zip…
+With the .zip you installed it from, more is found: the app reads in its code which folders it uses. You can also drop it here.
+A Claude file could not be read, so the app cannot tell what was removed. See the notice above.
+Nothing here yet. The app remembers what it sees installed, so it will appear here even if you remove it from Claude.
+Remove from the list
+No leftovers in the places the app knows.
+Possible leftovers: {}
+Review and delete
+{} mentions its name. The app does not change it.
+It looked by name in the Claude folders, in the hidden folders of your user, in .config and in AppData (Linux: .local/share), and in the paths its code names, if the app has seen it. Data saved under another name that its code does not write out cannot be found.
+Delete what is left of {}?
+The leftovers of {} that you chose were deleted.
+{} is installed. Uninstall it from its tab: that also looks for its leftovers.
+{} did not come back after opening Claude.
+It did not come back after opening Claude.
+It came back, so it is still in your account. It is in: {}
+Close Claude, remove it on the website, reload the page to see that it stays removed, and uninstall it here again.
+Open the page to remove it from the account
+If the website already shows it as removed, Claude's servers are sending it again: this app cannot prevent that.
+Uninstalled from this PC.
+With Claude closed, remove it from your account and reload the page to see that it stays removed.
+Claude is open. It has not come back so far: {} min. Keep both open until {total}.
+Close Claude completely, from the system tray too, and open it again. The app will check whether it comes back.
+Open Claude and leave this app open. It will check whether it comes back.
+the file is too large
+it has no plugin or skill inside
+Backups
+The app saves here a copy of what you uninstall: {}
+There are no backups yet.
+A backup may hold passwords or keys that the plugin had saved. Delete the ones you do not need.
+Delete
+Restore
+Restore {}?
+This is created or gets its entry back. Nothing that already exists is overwritten:
+Delete the backup of {}?
+You will not be able to restore it.
+{} was restored. Restart Claude to see it.
+The backup of {} was deleted.
+{} min ago
+{} h ago
+{} days ago
+the path has invalid characters
+the backup is not valid
+it already exists
+the file has another format now
+Overview
+in total
+Review and clean
+Claude uses {} on this PC
+Plugins and skills
+What Cleanup can delete
+Conversations and projects
+Other Claude files
+There is nothing to clean.
+Clean ({})
+Your login, settings, projects and conversations are never touched.
+Recommended
+Optional: check before ticking
+Free {}?
+Freed {}.
+This could not be deleted. Close Claude and try again:
+Claude is open. Close it and try again.
+App cache
+Claude creates it again. The next start may be slower.
+Logs and temporary files
+Technical records and crash reports. Claude does not need them.
+Old plugin versions
+Claude already replaced them with a newer version.
+Leftovers of uninstalled plugins
+Files, saved data and Claude's own trash. You will not be able to recover them.
+Scratch files of past sessions
+Claude's working folder. It may hold drafts that you did not save elsewhere.
+Large downloads
+Claude downloads them again when it needs them, and they can take several GB. There is a report of files kept inside the Cowork virtual machine being lost when it was reinstalled.
+Cache
+Logs
+Crash reports
+Cowork virtual machine
+Copy of Claude Code inside the app
+Temporary files
+Scratch files
+Claude's trash
+Old version
+Extension
+Claude Code, from your account
+Claude desktop
+Claude desktop, from your account
+Project
+Installed files
+Account record
+Saved data
+Saved settings
+Same name
+Its code uses it
+Original folder of the link
+user folder not found
+invalid plugin identifier
+the path leaves the expected folder
+it may be in use again
+it is installed again
+still on disk
+the entry is still there
+Plugin
+Plugins
+Skill
+Skills
+System language
+Security notice
+If a project, plugin or skill from someone else contains a link to another computer, this app may follow it when it opens or refreshes. Windows could then send that computer data that helps to guess your password. Keep only the ones you trust.
+Claude is open
+Claude is closed
+Can be cleaned
+To review
+Repeated
+Results
+Settings
+Language
+Made by {}
+Unofficial: not made or endorsed by Anthropic.
+Search plugins, skills and connectors
+Nothing found with that name.
+Close
+Everything is up to date.
+Select several
+Selected: {}
+Uninstall {} at once?
+Uninstalled: {}.
+Nothing was uninstalled.
+{} could not be uninstalled.
+Save a backup of each one first
+These ship with Claude and deleting them is not recommended: {}
+These come from your Claude account and will be downloaded again unless you remove them there too: {}
+Marketplaces
+Its copy on this PC
+no plugin uses it
+used by {}
+Remove {}?
+Remove the marketplace {}?
+No installed plugin uses it. This is deleted from the PC:
+There is no backup. To get it back, add it in Claude again: {}
+It is the official one: Claude may add it again by itself.
+Claude may add it again, because this project asks for it: {}
+The marketplace {} was removed.
+No plugin uses this marketplace any more: {}. You can remove it in Plugins.
+The marketplace of this plugin, {}, is not in Claude any more. If the plugin does not load or update, add it again there.
+Old backups
+Delete the old ones ({})
+Over 3 months old. They take {} and may hold keys.
+Delete {} old backups?
+You will not be able to restore:
+Old backups deleted. Freed {}.
+Uninstalling {}…
+Uninstalling {} at once…
+Removing {}…
+Cleaning…
+Restoring {}…
+Deleting the backup…
+Deleting the old backups…
+Deleting the leftovers…
+Looking for leftovers of {}…
+Reading the .zip…
+No file dialog was found. Install zenity, or drop the .zip on this window.
+Finished looking for {}.
